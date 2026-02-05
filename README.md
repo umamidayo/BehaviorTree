@@ -6,7 +6,7 @@ This is an independent package that you can quickly drop into any Roblox project
 ## Uses
 Craft complex, layered decision trees for non-player characters (NPCs), allowing them to make decisions such as patrolling, chasing, searching, or interacting with players based on context and conditions.
 - **Enemy Behavior**: Manage enemy states like idle, aggressive, fleeing, or searching using composable node trees.
-- **Companion & Pet Logic**: Design pets or companions with selectable behaviors: following the player, seeking food, responding to commands—implementing checks and actions as needed.
+- **Companion & Pet Logic**: Design pets or companions with selectable behaviors: following the player, seeking food, responding to commands: implementing checks and actions as needed.
 - **Interactive Objects**: Enable smart interactions for objects in the game world (doors, switches, levers, etc.), which can react based on player actions or environmental conditions.
 - **Simulation Agents**: Add intelligence to crowd agents, villagers, or creatures in simulation-style games.
 
