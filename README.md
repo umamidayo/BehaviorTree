@@ -3,9 +3,6 @@ A hierarchical data structure that's used to develop various decision-making age
 
 This is an independent package that you can quickly drop into any Roblox project and start developing your own NPC patterns.
 
-## Open Source
-Although this package is publicly available, I won't be able to actively maintain it. However, contributions are much appreciated to help out everyone who's using this package. 
-
 ## Uses
 Craft complex, layered decision trees for non-player characters (NPCs), allowing them to make decisions such as patrolling, chasing, searching, or interacting with players based on context and conditions.
 - **Enemy Behavior**: Manage enemy states like idle, aggressive, fleeing, or searching using composable node trees.
@@ -14,6 +11,9 @@ Craft complex, layered decision trees for non-player characters (NPCs), allowing
 - **Simulation Agents**: Add intelligence to crowd agents, villagers, or creatures in simulation-style games.
 
 ### ...and much, much more.
+
+## Open Source
+Although this package is publicly available, I won't be able to actively maintain it. However, contributions are much appreciated to help out everyone who's using this package. 
 
 
 ## Getting Started
